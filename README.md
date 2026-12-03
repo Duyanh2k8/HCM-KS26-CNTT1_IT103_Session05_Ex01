@@ -1,5 +1,5 @@
 # Lắp thẻ đặt lịch bác sĩ bằng ba tầng Auto Layout
-[XEM BÀI LÀM Ở ĐÂY](https://www.figma.com/design/RUrszahWSwvgo14UYUBT4k/Untitled?node-id=0-1&t=8ORwUOMulHYoXPLI-1)
+[XEM BÀI LÀM Ở ĐÂY](https://www.figma.com/design/ijtwoT3U5IDvBrZQSMeBYs/Untitled?node-id=1-18&t=75x6powqbQVdEfBN-1)
 
 ### Ảnh bước 5
 <img width="2559" height="1349" alt="image" src="https://github.com/user-attachments/assets/8d9e5047-3c89-4dd3-bac6-6f1c853818f2" />
